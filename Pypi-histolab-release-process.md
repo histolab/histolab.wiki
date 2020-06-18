@@ -5,7 +5,7 @@ $ git pull origin master
 
 $ make cleandocs docs
 
-$ pytest --mpl --cov-report html --cov=histolab tests 
+$ pytest --cov-report html --cov=histolab tests 
 ```
 
 **Step 2**
