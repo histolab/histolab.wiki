@@ -9,7 +9,7 @@ $ pytest --cov-report html --cov=histolab tests
 ```
 
 **Step 2**
- - Update __version__ in src/histolab/__init__.py
+ - Update __version__ in `src/histolab/__init__.py`
  - Summarize changes for new version in CHANGELOG.md.
 
 **Step 3**
@@ -33,3 +33,6 @@ $ git push --tags
 $ make build
 $ make upload
 ```
+
+BEFORE UPLOAD TO THE OFFICIAL PYPI TRY FIRST ON THE PYPI TEST
+https://packaging.python.org/guides/using-testpypi/#using-testpypi-with-twine
